@@ -21423,7 +21423,7 @@
 		)
 	)
 	(gr_text "GND"
-		(at 157.5 138.6 0)
+		(at 157.5 139.0 0)
 		(layer "F.SilkS")
 		(uuid "825e9cde-03c0-4570-b06e-209c25619bb4")
 		(effects
