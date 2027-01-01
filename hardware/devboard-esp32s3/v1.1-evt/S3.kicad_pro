@@ -1,0 +1,56 @@
+{
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_through_hole_diameter": 0.2,
+        "min_hole_clearance": 0.18,
+        "min_clearance": 0.15,
+        "min_text_height": 0.65
+      }
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.15,
+        "track_width": 0.16,
+        "via_diameter": 0.65,
+        "via_drill": 0.3
+      },
+      {
+        "name": "Supply",
+        "clearance": 0.15,
+        "track_width": 0.3,
+        "via_diameter": 0.7,
+        "via_drill": 0.3
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "Supply",
+        "pattern": "/3V3"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "/VBUS"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "/SW1"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "/SW2"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "/BAT"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "/SYS"
+      }
+    ]
+  }
+}

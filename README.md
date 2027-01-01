@@ -11,12 +11,15 @@
 ```text
 ├── hardware/          # 設計原始檔（KiCad / Kelvin 專案與本地封裝庫）
 │   ├── devboard-esp32s3/v1.0-evt/
+│   ├── devboard-esp32s3/v1.1-evt/
 │   └── r4-pro-compact/v1.0-evt/
 ├── fab/               # 製造輸出（Gerber ZIP、BOM、疊層與板廠說明）
 │   ├── devboard-esp32s3/v1.0-evt/{gerber,bom,notes}/
+│   ├── devboard-esp32s3/v1.1-evt/{gerber,bom,notes}/
 │   └── r4-pro-compact/v1.0-evt/{gerber,bom,notes}/
 ├── docs/              # 文件、接腳圖、機構圖、渲染預覽與 ERC/DRC 驗證報告
 │   ├── devboard-esp32s3/v1.0-evt/{pinmap,renders,verification}/
+│   ├── devboard-esp32s3/v1.1-evt/{pinmap,renders,verification}/
 │   └── r4-pro-compact/v1.0-evt/{mechanical,renders,verification}/
 └── releases/          # 完整打包的專案歸檔 ZIP
 ```
@@ -25,7 +28,18 @@
 
 ## 硬體版本總覽
 
-### 1. ESP32-S3 AI DevBoard V1.0（工程驗證板）
+### 1. ESP32-S3 AI DevBoard V1.1（工程驗證板 · 推薦）
+
+100 × 80 mm（仍在 JLCPCB 100×100 mm 特價級距內）四層矩形開發驗證板，沿用 V1.0 全部電路並改為 **全單面貼裝（F.Cu only，0 顆背面元件）**、將 `J3` 18 腳位與 9 組跳線完整名稱全數印在正面絲印、`J21` microSD 卡槽貼齊上板邊無干涉，並拉寬雙 USB-C 間距至 44 mm。
+
+* **JLCPCB 裸板打樣檔**：[DevBoard-V1.1-JLCPCB.zip](fab/devboard-esp32s3/v1.1-evt/gerber/DevBoard-V1.1-JLCPCB.zip)
+* **Kelvin / KiCad 專案**：[S3.kicad_pro](hardware/devboard-esp32s3/v1.1-evt/S3.kicad_pro) · [PCB](hardware/devboard-esp32s3/v1.1-evt/S3.kicad_pcb)
+* **BOM 與板廠說明**：[BOM.csv](fab/devboard-esp32s3/v1.1-evt/bom/BOM.csv)（115 料位，全部 Side=F） · [Stackup.txt](fab/devboard-esp32s3/v1.1-evt/notes/Stackup.txt) · [JLCPCB.txt](fab/devboard-esp32s3/v1.1-evt/notes/JLCPCB.txt)
+* **手冊與接腳查詢**：[README.md](docs/devboard-esp32s3/v1.1-evt/README.md) · [Pins.csv](docs/devboard-esp32s3/v1.1-evt/pinmap/Pins.csv)
+* **圖面預覽**：[preflight.png](docs/devboard-esp32s3/v1.1-evt/renders/preflight.png) · [DevBoard-V1.1.png](docs/devboard-esp32s3/v1.1-evt/renders/DevBoard-V1.1.png) · [top.png](docs/devboard-esp32s3/v1.1-evt/renders/top.png) · [bottom.png](docs/devboard-esp32s3/v1.1-evt/renders/bottom.png)
+* **驗證報告**：[DRC.txt](docs/devboard-esp32s3/v1.1-evt/verification/DRC.txt)（0 violations / 0 unconnected） · [Verification.txt](docs/devboard-esp32s3/v1.1-evt/verification/Verification.txt)（PASS，Paste,Bot 空層）
+
+### 2. ESP32-S3 AI DevBoard V1.0（工程驗證板）
 
 80 × 60 mm 四層矩形開發驗證板，引出雙 USB-C、顯示器、音訊、感測器、microSD、擴充排針與 9 組隔離跳線／14 個裸銅測試點，方便逐支路除錯與量測電流。
 
@@ -37,7 +51,7 @@
 * **圖面預覽**：[preflight.png](docs/devboard-esp32s3/v1.0-evt/renders/preflight.png) · [DevBoard.png](docs/devboard-esp32s3/v1.0-evt/renders/DevBoard.png) · [top.png](docs/devboard-esp32s3/v1.0-evt/renders/top.png) · [bottom.png](docs/devboard-esp32s3/v1.0-evt/renders/bottom.png)
 * **驗證報告**：[ERC.txt](docs/devboard-esp32s3/v1.0-evt/verification/ERC.txt)（0 Err / 0 Warn） · [DRC.txt](docs/devboard-esp32s3/v1.0-evt/verification/DRC.txt)（0 violations / 0 unconnected） · [Verification.txt](docs/devboard-esp32s3/v1.0-evt/verification/Verification.txt)（PASS）
 
-### 2. R4 Pro Compact（圓形工程樣機）
+### 3. R4 Pro Compact（圓形工程樣機）
 
 直徑 60 mm 圓形四層雙面貼裝開發主板，透過三支 M2 隔柱直接對接 Waveshare 1.85" 圓形觸控螢幕背面。
 
