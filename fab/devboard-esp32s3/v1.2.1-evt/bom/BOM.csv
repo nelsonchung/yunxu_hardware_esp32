@@ -70,9 +70,9 @@ R301,10k,Resistor_SMD:R_0603_1608Metric,27,32,0,F,SMT,C25804
 R302,4.7k,Resistor_SMD:R_0603_1608Metric,27,34.5,0,F,SMT,C23162
 J2,GPIO L,Connector_PinHeader_2.54mm:PinHeader_1x18_P2.54mm_Vertical,3.0,14.0,0,F,Manual,
 J3,GPIO R,Connector_PinHeader_2.54mm:PinHeader_1x18_P2.54mm_Vertical,97.0,14.0,0,F,Manual,
-J8,JTAG,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,73.0,76.0,90,F,Manual,
+J8,JTAG,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,76.5,76.0,90,F,Manual,
 J9,I2S,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,12.0,20.0,0,F,Manual,
-J11,UART0,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,73.0,69.0,90,F,Manual,
+J11,UART0,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,62.5,76.0,90,F,Manual,
 J14,ADC,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,17.5,20.0,0,F,Manual,
 J15,Qwiic B,Connector_JST:JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical,90.95,11.65,0,F,SMT,C51940129
 JP1,MCU,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,23.0,20.0,0,F,Manual,

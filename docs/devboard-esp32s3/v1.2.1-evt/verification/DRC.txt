@@ -1,8 +1,72 @@
 ** Drc report for S3.kicad_pcb **
-** Created on 2027-01-01T09:10:07 **
+** Created on 2027-01-01T09:13:35 **
 ** Report includes: Errors, Warnings, Exclusions **
 
-** Found 0 DRC violations **
+** Found 16 DRC violations **
+[clearance]: Clearance violation (zone clearance 0.2000 mm; actual 0.0000 mm)
+    Local override; error
+    @(162.5000 mm, 136.0000 mm): PTH pad 1 [GND] of J11
+    @(100.4300 mm, 60.4300 mm): Zone [3V3] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.1800 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(162.5000 mm, 136.0000 mm): PTH pad 1 [GND] of J11
+    @(100.4300 mm, 60.4300 mm): Zone [3V3] on In2.Cu, priority 0
+[clearance]: Clearance violation (zone clearance 0.2000 mm; actual 0.0000 mm)
+    Local override; error
+    @(165.0400 mm, 136.0000 mm): PTH pad 2 [TXD0] of J11
+    @(100.4300 mm, 60.4300 mm): Zone [3V3] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.1800 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(165.0400 mm, 136.0000 mm): PTH pad 2 [TXD0] of J11
+    @(100.4300 mm, 60.4300 mm): Zone [3V3] on In2.Cu, priority 0
+[clearance]: Clearance violation (zone clearance 0.2000 mm; actual 0.0000 mm)
+    Local override; error
+    @(167.5800 mm, 136.0000 mm): PTH pad 3 [RXD0] of J11
+    @(100.4300 mm, 60.4300 mm): Zone [3V3] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.1800 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(167.5800 mm, 136.0000 mm): PTH pad 3 [RXD0] of J11
+    @(100.4300 mm, 60.4300 mm): Zone [3V3] on In2.Cu, priority 0
+[clearance]: Clearance violation (zone clearance 0.2000 mm; actual 0.0000 mm)
+    Local override; error
+    @(179.0400 mm, 136.0000 mm): PTH pad 2 [EXT39] of J8
+    @(100.4300 mm, 60.4300 mm): Zone [3V3] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.1800 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(179.0400 mm, 136.0000 mm): PTH pad 2 [EXT39] of J8
+    @(100.4300 mm, 60.4300 mm): Zone [3V3] on In2.Cu, priority 0
+[clearance]: Clearance violation (zone clearance 0.2000 mm; actual 0.0000 mm)
+    Local override; error
+    @(181.5800 mm, 136.0000 mm): PTH pad 3 [EXT40] of J8
+    @(100.4300 mm, 60.4300 mm): Zone [3V3] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.1800 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(181.5800 mm, 136.0000 mm): PTH pad 3 [EXT40] of J8
+    @(100.4300 mm, 60.4300 mm): Zone [3V3] on In2.Cu, priority 0
+[clearance]: Clearance violation (zone clearance 0.2000 mm; actual 0.0000 mm)
+    Local override; error
+    @(184.1200 mm, 136.0000 mm): PTH pad 4 [EXT41] of J8
+    @(100.4300 mm, 60.4300 mm): Zone [3V3] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.1800 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(184.1200 mm, 136.0000 mm): PTH pad 4 [EXT41] of J8
+    @(100.4300 mm, 60.4300 mm): Zone [3V3] on In2.Cu, priority 0
+[clearance]: Clearance violation (zone clearance 0.2000 mm; actual 0.0000 mm)
+    Local override; error
+    @(186.6600 mm, 136.0000 mm): PTH pad 5 [EXT42] of J8
+    @(100.4300 mm, 60.4300 mm): Zone [3V3] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.1800 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(186.6600 mm, 136.0000 mm): PTH pad 5 [EXT42] of J8
+    @(100.4300 mm, 60.4300 mm): Zone [3V3] on In2.Cu, priority 0
+[clearance]: Clearance violation (zone clearance 0.2000 mm; actual 0.0000 mm)
+    Local override; error
+    @(189.2000 mm, 136.0000 mm): PTH pad 6 [GND] of J8
+    @(100.4300 mm, 60.4300 mm): Zone [3V3] on In2.Cu, priority 0
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.1800 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(189.2000 mm, 136.0000 mm): PTH pad 6 [GND] of J8
+    @(100.4300 mm, 60.4300 mm): Zone [3V3] on In2.Cu, priority 0
 
 ** Found 0 unconnected pads **
 
