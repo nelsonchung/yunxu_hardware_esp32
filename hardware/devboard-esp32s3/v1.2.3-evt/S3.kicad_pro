@@ -1,0 +1,95 @@
+{
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_through_hole_diameter": 0.2,
+        "min_hole_clearance": 0.18,
+        "min_clearance": 0.15,
+        "min_text_height": 0.65
+      }
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.15,
+        "track_width": 0.18,
+        "via_diameter": 0.65,
+        "via_drill": 0.3
+      },
+      {
+        "name": "PowerHigh",
+        "clearance": 0.13,
+        "track_width": 0.6,
+        "via_diameter": 0.75,
+        "via_drill": 0.35
+      },
+      {
+        "name": "PowerBranch",
+        "clearance": 0.15,
+        "track_width": 0.35,
+        "via_diameter": 0.65,
+        "via_drill": 0.3
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "PowerHigh",
+        "pattern": "BAT"
+      },
+      {
+        "netclass": "PowerHigh",
+        "pattern": "SYS"
+      },
+      {
+        "netclass": "PowerHigh",
+        "pattern": "3V3"
+      },
+      {
+        "netclass": "PowerHigh",
+        "pattern": "VBUS"
+      },
+      {
+        "netclass": "PowerHigh",
+        "pattern": "V_MCU"
+      },
+      {
+        "netclass": "PowerHigh",
+        "pattern": "V_AMP"
+      },
+      {
+        "netclass": "PowerHigh",
+        "pattern": "SW1"
+      },
+      {
+        "netclass": "PowerHigh",
+        "pattern": "SW2"
+      },
+      {
+        "netclass": "PowerBranch",
+        "pattern": "V_LCD"
+      },
+      {
+        "netclass": "PowerBranch",
+        "pattern": "V_SD"
+      },
+      {
+        "netclass": "PowerBranch",
+        "pattern": "V_MIC"
+      },
+      {
+        "netclass": "PowerBranch",
+        "pattern": "V_SENS"
+      },
+      {
+        "netclass": "PowerBranch",
+        "pattern": "DBG_3V3"
+      },
+      {
+        "netclass": "PowerBranch",
+        "pattern": "VBUS_DEBUG"
+      }
+    ]
+  }
+}
