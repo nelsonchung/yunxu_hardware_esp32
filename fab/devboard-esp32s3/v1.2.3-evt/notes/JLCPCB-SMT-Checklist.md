@@ -7,7 +7,7 @@
 
 |位號|核對內容|
 |---|---|
-|C1、C2、C7|[C97953](https://jlcpcb.com/partdetail/C97953) Murata GRM31CR71A106KA01L，1206、10 µF、10 V。不要代成 C5448950。|
+|C1、C2、C7|[C13585](https://jlcpcb.com/partdetail/C13585) Samsung CL31A106KBHNNNE，1206、10 µF、50 V X5R（Basic Part，免換料費）。|
 |R9、R10|[C2984443](https://jlcpcb.com/partdetail/C2984443)，0603、4.00 kΩ、1%。兩顆都裝。|
 |L1|[C520302](https://jlcpcb.com/partdetail/C520302) CR4018-2R2M，2.2 µH，溫升電流 2 A、飽和電流 2.7 A。90°，焊端上下排列。[資料表第 8 頁](https://datasheet.lcsc.com/datasheet/pdf/1d417c98c543d3c5b231d56428a59204.pdf?productCode=C520302#page=8) 建議焊盤 3.7 × 1.1 mm、間距 1.9 mm，本板 3.6 × 1.15 mm、間距 1.8 mm，外跨同為 4.1 mm。首件確認焊端重疊與溫升。|
 |U1、J21、J1/J40|天線朝上且超出板邊，microSD 開口向上，USB 開口向下。|
