@@ -15,7 +15,7 @@ pass  Silkscreen text size: smallest text 1 mm high, minimum 1 mm
 pass  Mask web: 0.1 mm, minimum 0.1 mm
 pass  Gerber folder: Exported files match
 pass  Fabrication ZIP: All archived files match the export
-pass  Drill holes: 342 holes in the files, 342 on the board
+pass  Drill holes: 343 holes in the files, 343 on the board
 pass  Copper spacing: no copper of different nets closer than 0.09 mm
 pass  Pad to track: pads and tracks of different nets at least 0.1 mm
 pass  Copper to board edge: copper to the outline and slots at least 0.2 mm
