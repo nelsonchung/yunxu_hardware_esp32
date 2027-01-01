@@ -22236,17 +22236,6 @@
 			)
 		)
 	)
-	(gr_text "TX"
-		(at 185 101.8 0)
-		(layer "F.SilkS")
-		(uuid "09e7d774-bfca-4261-9342-d5a5545530db")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.16)
-			)
-		)
-	)
 	(gr_text "SD"
 		(at 188.7 79.6 0)
 		(layer "F.SilkS")
