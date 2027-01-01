@@ -6,7 +6,7 @@ Copper,L1,Top: 15338 coordinates within outline
 Copper,L4,Bot: 9495 coordinates within outline
 Soldermask,Top: 11760 coordinates within outline
 Soldermask,Bot: 2861 coordinates within outline
-Legend,Top: 4583 coordinates within outline
+Legend,Top: 4693 coordinates within outline
 Paste,Top: 420 coordinates within outline
 Profile,NP: 5 coordinates within outline
 Paste,Bot: EMPTY (confirmed single-sided F.Cu assembly)
