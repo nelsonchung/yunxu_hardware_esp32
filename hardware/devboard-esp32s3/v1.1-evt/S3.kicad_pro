@@ -14,42 +14,81 @@
       {
         "name": "Default",
         "clearance": 0.15,
-        "track_width": 0.16,
+        "track_width": 0.18,
         "via_diameter": 0.65,
         "via_drill": 0.3
       },
       {
-        "name": "Supply",
+        "name": "PowerHigh",
+        "clearance": 0.13,
+        "track_width": 0.6,
+        "via_diameter": 0.75,
+        "via_drill": 0.35
+      },
+      {
+        "name": "PowerBranch",
         "clearance": 0.15,
-        "track_width": 0.3,
-        "via_diameter": 0.7,
+        "track_width": 0.35,
+        "via_diameter": 0.65,
         "via_drill": 0.3
       }
     ],
     "netclass_patterns": [
       {
-        "netclass": "Supply",
-        "pattern": "/3V3"
+        "netclass": "PowerHigh",
+        "pattern": "BAT"
       },
       {
-        "netclass": "Supply",
-        "pattern": "/VBUS"
+        "netclass": "PowerHigh",
+        "pattern": "SYS"
       },
       {
-        "netclass": "Supply",
-        "pattern": "/SW1"
+        "netclass": "PowerHigh",
+        "pattern": "3V3"
       },
       {
-        "netclass": "Supply",
-        "pattern": "/SW2"
+        "netclass": "PowerHigh",
+        "pattern": "VBUS"
       },
       {
-        "netclass": "Supply",
-        "pattern": "/BAT"
+        "netclass": "PowerHigh",
+        "pattern": "V_MCU"
       },
       {
-        "netclass": "Supply",
-        "pattern": "/SYS"
+        "netclass": "PowerHigh",
+        "pattern": "V_AMP"
+      },
+      {
+        "netclass": "PowerHigh",
+        "pattern": "SW1"
+      },
+      {
+        "netclass": "PowerHigh",
+        "pattern": "SW2"
+      },
+      {
+        "netclass": "PowerBranch",
+        "pattern": "V_LCD"
+      },
+      {
+        "netclass": "PowerBranch",
+        "pattern": "V_SD"
+      },
+      {
+        "netclass": "PowerBranch",
+        "pattern": "V_MIC"
+      },
+      {
+        "netclass": "PowerBranch",
+        "pattern": "V_SENS"
+      },
+      {
+        "netclass": "PowerBranch",
+        "pattern": "DBG_3V3"
+      },
+      {
+        "netclass": "PowerBranch",
+        "pattern": "VBUS_DEBUG"
       }
     ]
   }
