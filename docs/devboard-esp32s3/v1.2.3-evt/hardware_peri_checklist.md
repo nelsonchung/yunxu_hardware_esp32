@@ -6,7 +6,9 @@
 
 ## 1. LCD 觸控螢幕模組（可直接對插 `J10`）
 
-`v1.2.3-evt` 的 `J10` 已對齊 **Waveshare 15-pin GH1.25（QSPI + I²C 觸控）** 腳位定義（commit `4d6fb87` 已將 `Pin 10 = LCD_RST`、`Pin 14 = TP_RST` 修正一致）。購買純螢幕模組後，**使用隨附的 15-pin GH1.25 排線直接對插即可，免焊接**。
+`v1.2.3-evt` 的 `J10` 已對齊 **Waveshare 15-pin GH1.25（QSPI + I²C 觸控）** 官方電路圖 PDF（[1.85inch Touch LCD Module.pdf](https://github.com/waveshareteam/1.85inch-Touch-LCD-Module/blob/main/schematic/1.85inch%20Touch%20LCD%20Module.pdf) 連接器 `P1`：**`Pin 10 = TP_RST`、`Pin 14 = LCD_RST`**）。購買純螢幕模組後，**使用隨附的 15-pin GH1.25 排線直接對插即可，免焊接**。
+
+> 註：Waveshare Wiki 頁面文字表格曾將 `Pin 10` 與 `Pin 14` 誤植相反，實際出貨模組應以 GitHub 官方電路圖 PDF 為準。
 
 | 型號 | 規格 / 驅動晶片 | 與 `J10` 相容 | 購買與參考連結 |
 | :--- | :--- | :---: | :--- |
@@ -42,11 +44,11 @@ JLCPCB SMT 已包含貼焊 `J10`（不需自行購買或焊接）。
 | Pin | 網路名稱 | 功能 | Pin | 網路名稱 | 功能 |
 | :---: | :--- | :--- | :---: | :--- | :--- |
 | 1 | `V_LCD` | 3.3V 電源（經 `JP2` 跳線） | 9 | `TE` | 未接（NC） |
-| 2 | `GND` | 接地 | **10** | **`LCD_RST`** | LCD 重置（由 `TCA9554` 控制） |
+| 2 | `GND` | 接地 | **10** | **`TP_RST`** | 觸控重置（由 `TCA9554` 控制） |
 | 3 | `LCD_D0` | QSPI IO0 | 11 | `LCD_BL` | 背光控制 |
 | 4 | `LCD_D1` | QSPI IO1 | 12 | `IO8` | 觸控 I²C `SDA` |
 | 5 | `LCD_D2` | QSPI IO2 | 13 | `IO18` | 觸控 I²C `SCL` |
-| 6 | `LCD_D3` | QSPI IO3 | **14** | **`TP_RST`** | 觸控重置（由 `TCA9554` 控制） |
+| 6 | `LCD_D3` | QSPI IO3 | **14** | **`LCD_RST`** | LCD 重置（由 `TCA9554` 控制） |
 | 7 | `LCD_CLK` | QSPI 時脈 | 15 | `TP_INT` | 觸控中斷 |
 | 8 | `LCD_CS` | LCD 片選 | — | — | — |
 
