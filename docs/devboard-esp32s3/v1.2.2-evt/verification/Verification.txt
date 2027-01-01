@@ -1,0 +1,37 @@
+ZIP CRC OK, 14 files
+Closed profile 100.000 x 80.000 mm, origin (100.0, -60.0)
+Copper,L2,Inr: 13250 coordinates within outline
+Copper,L3,Inr: 13949 coordinates within outline
+Copper,L1,Top: 16000 coordinates within outline
+Copper,L4,Bot: 9781 coordinates within outline
+Soldermask,Top: 12092 coordinates within outline
+Soldermask,Bot: 2899 coordinates within outline
+Legend,Top: 5381 coordinates within outline
+Paste,Top: 434 coordinates within outline
+Profile,NP: 5 coordinates within outline
+Paste,Bot: EMPTY (confirmed single-sided F.Cu assembly)
+Legend,Bot: 2420 coordinates within outline
+PTH round holes (mm: count) {0.2: 12, 0.3: 198, 0.35: 37, 0.75: 2, 1.0: 78}, slot lengths (mm) [1.7, 1.4, 1.7, 1.4, 1.7, 1.4, 1.7, 1.4]
+NPTH round holes (mm: count) {0.5: 1, 0.65: 4, 0.9: 2, 3.2: 4}, slot lengths (mm) []
+Job: 4 layers, 1.6 mm
+PASS: archive structure, profile, layer coordinates and drill geometry
+Kelvin XML vs PCB: 483 unique numbered pin assignments, 456 connected. All match.
+MCP73831 PROG: JP8 open 4k, short 2k. Nominal 250/500 mA. Netlist check only.
+SD_CLK GPIO39: 43.9802 mm on F.Cu, 0 vias
+SD_CMD GPIO40: 43.9802 mm on F.Cu, 0 vias
+SD_D0 GPIO38: 43.9802 mm on F.Cu, 0 vias
+SD_D1 GPIO48: 44.1500 mm on F.Cu, 0 vias
+SD_D2 GPIO42: 43.9802 mm on F.Cu, 0 vias
+SD_D3 GPIO41: 43.9802 mm on F.Cu, 0 vias
+SDMMC max spread 0.1698 mm. Trace geometry only.
+USB_P: 0 via(s) across all branches
+USB_N: 2 via(s) across all branches
+DBG_DP: 0 via(s) across all branches
+DBG_DM: 2 via(s) across all branches
+DP: 0 via(s) across all branches
+DM: 0 via(s) across all branches
+VBUS: 5 via(s) across all branches
+SYS: 8 via(s) across all branches
+BAT: 2 via(s) across all branches
+V_MCU: 6 via(s) across all branches
+Assembly: 110 fitted, 92 SMT with LCSC IDs, 18 manual, 6 DNP. BOM/CPL reference sets match.
