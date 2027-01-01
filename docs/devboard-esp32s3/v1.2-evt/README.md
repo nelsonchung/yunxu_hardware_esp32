@@ -44,7 +44,7 @@ USB 朝下。兩側排針由上往下，正面方焊盤為 1。IO 皆用 3.3 V�
 - J3 右排依序為 GND、1、2、43、44、42*、41*、40*、39*、38*、0、45、48*、47、21、14、13、12。星號為選配連接。
 - J1 原生 USB-C，GPIO19 D−、20 D+。J6 輸出 J1 的 VBUS，不能反灌。J40 除錯 USB-C 與主板共地，JP40、JP41 只在兩邊都已供電時接通。拔線或關機前先移除兩跳帽。J11 外接 UART0 時拔除兩跳帽。手動下載按住 BOOT、按放 RESET 再放開 BOOT。
 - JP1 MCU，JP2 螢幕，JP3 IMU 與 RTC，JP4 SD，JP5 麥克風，JP6 功放 SYS，JP7 麥克風資料。只接需要的支路。量測電流時用電表串聯取代相應跳帽，先停止匯流排活動並排除訊號反向供電。SW7 OFF 只關閉 3.3 V 穩壓器，SYS 和充電支路仍可能帶電。
-- J4/J15 共用 Qwiic SDA 8、SCL 18。IMU 0x6A、電量計 0x36、RTC 0x51、TCA9554 0x20。P0 LCD_RST、P1 TP_RST、P2 BL、P3/P4 音量鍵。RGB GPIO9/10/11 低有效。
+- J4/J15 共用 Qwiic SDA 8、SCL 18。IMU (LSM6DS3TR-C) 0x6B、電量計 0x36、RTC 0x51、TCA9554 0x20。P0 LCD_RST、P1 TP_RST、P2 BL、P3/P4 音量鍵。RGB GPIO9/10/11 低有效。
 - J10 接 Waveshare 1.85inch Touch LCD Module，GH 15P 直通線。D0–D3 為 12、13、14、21，CLK 47，CS 16，中斷 15。依[模組電路圖](https://github.com/waveshareteam/1.85inch-Touch-LCD-Module/blob/main/schematic/1.85inch%20Touch%20LCD%20Module.pdf)第 10 腳 TP_RST、第 14 腳 LCD_RST，接線前核對版本。
 - J9 I²S 為 GND、3V3、GPIO4 BCLK、5 LRCLK、6 MIC_DATA、7 SPK_DATA。外接麥克風先拔 JP7。J20 接 8 Ω 喇叭，任一端都不可接地。J14 ADC 的 GPIO4 與音訊共用。
 - TP1–7 依序為 VBUS、3V3、BAT、SYS、GND、TX、RX。TP8–14 為 SDA、SCL、EN、BOOT、BCLK、LRCLK、GND。

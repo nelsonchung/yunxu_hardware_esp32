@@ -1,6 +1,6 @@
 ** Drc report for S3.kicad_pcb **
-** Created on 2027-01-01T07:01:02 **
-** Report includes: Errors, Warnings **
+** Created on 2027-01-01T08:22:21 **
+** Report includes: Errors, Warnings, Exclusions **
 
 ** Found 0 DRC violations **
 
