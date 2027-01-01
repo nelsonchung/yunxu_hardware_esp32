@@ -1,0 +1,35 @@
+pass  Copper layers: 4
+pass  Copper weight: 1 oz (35 um) outer, 0.4 oz (15.2 um) inner
+pass  Board thickness: 1.59 mm
+pass  Board outline: closed, 100 x 80 mm
+pass  Track width: smallest 0.2 mm, minimum 0.09 mm
+pass  Via drill: smallest 0.3 mm, minimum 0.15 mm
+pass  Via diameter: smallest 0.6 mm, minimum 0.25 mm
+pass  Via annular ring: smallest 0.15 mm, minimum 0.05 mm
+pass  Pad annular ring: smallest 0.2 mm, minimum 0.15 mm
+pass  Plated hole: smallest 0.2 mm, minimum 0.15 mm
+pass  Non-plated hole: smallest 0.5 mm, minimum 0.5 mm
+pass  Zone minimum width: smallest 0.16 mm (zone GND at (100.43, 60.43)), minimum 0.0889 mm
+pass  Silkscreen line width: smallest 0.16 mm (text "G" at (105.8, 74)), minimum 0.15 mm
+pass  Silkscreen text size: smallest text 1 mm high, minimum 1 mm
+pass  Mask web: 0.1 mm, minimum 0.1 mm
+pass  Gerber folder: Exported files match
+pass  Fabrication ZIP: All archived files match the export
+pass  Drill holes: 346 holes in the files, 346 on the board
+pass  Copper spacing: no copper of different nets closer than 0.09 mm
+pass  Pad to track: pads and tracks of different nets at least 0.1 mm
+pass  Copper to board edge: copper to the outline and slots at least 0.2 mm
+pass  Via hole spacing: holes beside a via or a thermal via pad at least 0.2 mm
+pass  Pad hole spacing: holes of two pads at least 0.45 mm
+pass  Unrouted connections: none
+pass  Design rules: 0 errors, 0 warnings under the project's own rules
+warn  Reference text: the reference designators will not be on the silkscreen: C1, C2, C3, C4, C5, C6, C7, C8, C9, C10 +106 more
+info  Copper balance: F.Cu 76 %, In1.Cu 95 %, In2.Cu 94 %, B.Cu 83 %
+warn  Price cliff: small holes: 12 items: U1 pad 41 with a 0.2 mm drill and 8 more. JLCPCB quotes via holes under 0.2 mm, and 0.2 to 0.3 mm holes with a pad under 0.45 mm, at its small-via price. Plated holes under 0.3 mm cost more than standard holes. To drop back to the standard price use a plated hole of 0.3 mm or more
+info  Assembly files: 66 BOM lines, 110 placements
+warn  Part numbers: 110 without a LCSC part number: C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C100, C200 and 98 more
+info  Not populated: R206, R207, R208, R209, R210, R211
+warn  Left out of assembly: with pads but excluded from the BOM or placement files: TP1, TP2, TP3, TP4, TP5, TP6, TP7, TP8, TP9, TP10, TP11, TP12 and 2 more
+info  Rotations: 7 parts turned by the JLCPCB table: Q1 (SOT-23), U3 (SOT-23-6), U4 (SOT-23-5), U32 (TSSOP-8_3x3mm_P0.65mm), U33 (TSSOP-16_4.4x5mm_P0.65mm), U41 (SOT-23-6), U42 (SOT-23-5)
+warn  Rotation not in the table: Check D1 (LED_0805_2012Metric), D2 (D_SMA), D3 (LED_0805_2012Metric), D4 (LED_RGB_Wuerth-PLCC4_3.2x2.8mm_150141M173100), U1 (ESP32-S3-WROOM-1), U2 (Texas_DRC0010J), U20 (INMP441), U21 (TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm), U30 (LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y), U31 (TDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm), U40 (JEITA_SOIC-8_3.9x4.9mm_P1.27mm) in JLCPCB's 3D preview. If a part needs turning, set ft_rotation_offset on its symbol to the degrees to add and check the new export.
+warn  Rotation by package name: Check Q1 (SOT-23), U3 (SOT-23-6), U4 (SOT-23-5), U32 (TSSOP-8_3x3mm_P0.65mm), U33 (TSSOP-16_4.4x5mm_P0.65mm), U41 (SOT-23-6), U42 (SOT-23-5) in JLCPCB's 3D preview. Parts with the same package can face different ways. Leave correct placements unchanged. For kelvin-parts imports, ft_rotation_offset replaces the table rotation. Add any adjustment to the value shown above. For other libraries, enter just the adjustment. Recheck the preview after any change.
