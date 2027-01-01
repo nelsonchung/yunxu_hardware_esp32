@@ -7,7 +7,7 @@ pass  Via drill: smallest 0.3 mm, minimum 0.15 mm
 pass  Via diameter: smallest 0.6 mm, minimum 0.25 mm
 pass  Via annular ring: smallest 0.15 mm, minimum 0.05 mm
 pass  Pad annular ring: smallest 0.2 mm, minimum 0.15 mm
-pass  Plated hole: smallest 0.2 mm, minimum 0.15 mm
+pass  Plated hole: smallest 0.3 mm, minimum 0.15 mm
 pass  Non-plated hole: smallest 0.5 mm, minimum 0.5 mm
 pass  Zone minimum width: smallest 0.16 mm (zone GND at (100.43, 60.43)), minimum 0.0889 mm
 pass  Silkscreen line width: smallest 0.16 mm (text "G" at (105.8, 74)), minimum 0.15 mm
@@ -25,7 +25,7 @@ pass  Unrouted connections: none
 pass  Design rules: 0 errors, 0 warnings under the project's own rules
 warn  Reference text: the reference designators will not be on the silkscreen: C1, C2, C3, C4, C5, C6, C7, C8, C9, C10 +106 more
 info  Copper balance: F.Cu 76 %, In1.Cu 95 %, In2.Cu 94 %, B.Cu 83 %
-warn  Price cliff: small holes: 12 items: U1 pad 41 with a 0.2 mm drill and 8 more. JLCPCB quotes via holes under 0.2 mm, and 0.2 to 0.3 mm holes with a pad under 0.45 mm, at its small-via price. Plated holes under 0.3 mm cost more than standard holes. To drop back to the standard price use a plated hole of 0.3 mm or more
+pass  Price cliffs: no hole, track, board or part is past a standard price tier
 info  Assembly files: 66 BOM lines, 110 placements
 warn  Part numbers: 110 without a LCSC part number: C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C100, C200 and 98 more
 info  Not populated: R206, R207, R208, R209, R210, R211
