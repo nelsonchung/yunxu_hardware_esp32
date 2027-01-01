@@ -1,0 +1,25 @@
+JLC04161H-3313: 4 layers, 1.6 mm, 1 oz outer, 0.5 oz inner
+source: https://jlcpcb.com/impedance
+JLC04161H-3313, 1.6 mm, 1 oz outer, 0.5 oz inner
+
+stackup
+  F.Cu     copper   0.0350 mm
+           prepreg  0.0994 mm  3313, Dk 4.1
+  In1.Cu   copper   0.0152 mm
+           core     1.2650 mm  FR4, Dk 4.6
+  In2.Cu   copper   0.0152 mm
+           prepreg  0.0994 mm  3313, Dk 4.1
+  B.Cu     copper   0.0350 mm
+  board 1.5947 mm
+
+widths (planes In1.Cu, In2.Cu; pair gap 0.1500 mm; 1 GHz; without solder mask)
+  F.Cu     microstrip over In1.Cu, 0.0994 mm, Dk 4.10
+             50 ohm single        0.1838 mm
+             90 ohm differential  0.1966 mm
+            100 ohm differential  0.1622 mm
+  B.Cu     microstrip over In2.Cu, 0.0994 mm, Dk 4.10
+             50 ohm single        0.1838 mm
+             90 ohm differential  0.1966 mm
+            100 ohm differential  0.1622 mm
+
+Saved /Users/nelsonchung/Documents/Codex/2026-12-31/https-github-com-hridaya423-kelvin-https/work/route/mini.kicad_pcb

@@ -1,0 +1,19 @@
+ZIP CRC OK, 14 files
+Circular profile: two matched 30mm radius semicircles
+Copper,L2,Inr: 5899 coordinates within outline
+Copper,L3,Inr: 6034 coordinates within outline
+Copper,L1,Top: 7759 coordinates within outline
+Copper,L4,Bot: 6603 coordinates within outline
+Soldermask,Top: 5352 coordinates within outline
+Soldermask,Bot: 3481 coordinates within outline
+Legend,Top: 925 coordinates within outline
+Profile,NP: 4 coordinates within outline
+Paste,Top: 211 coordinates within outline
+Paste,Bot: 117 coordinates within outline
+Legend,Bot: 162 coordinates within outline
+PTH round holes (mm: count) {0.2: 12, 0.3: 124, 0.75: 2, 1.0: 18}, slot lengths (mm) [1.7, 1.4, 1.7, 1.4]
+NPTH round holes (mm: count) {0.5: 1, 0.65: 2, 2.4: 3}, slot lengths (mm) []
+Job: 4 layers, 1.6 mm
+PASS: archive structure, profile, layer coordinates and drill geometry
+M2 NPTH 2.40 mm, offsets from centre (mm, USB down): [(-21.0, 0.0), (14.85, -14.85), (14.85, 14.85)]
+Matches rotated manufacturer mounting pattern, not an assembled fit test.

@@ -1,0 +1,6 @@
+/work/
+/.omx/
+*.kicad_prl
+~*.lck
+.DS_Store
+.history/

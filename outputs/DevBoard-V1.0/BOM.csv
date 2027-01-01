@@ -1,0 +1,116 @@
+﻿Reference,Value,Footprint,X mm,Y mm,deg,Side
+U1,ESP32-S3-WROOM-1-N16R8,S3_Local:ESP32-S3-WROOM-1,32,6.75,0,F
+J1,USB4105-GF-A,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,24,56.75,0,F
+SW1,RESET,Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2,11.6,50.5,0,F
+SW2,BOOT,Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2,15,55.4,0,F
+R1,5.1k,Resistor_SMD:R_0603_1608Metric,18,48.85,0,F
+R2,5.1k,Resistor_SMD:R_0603_1608Metric,27.6,50,0,F
+R3,10k,Resistor_SMD:R_0603_1608Metric,18.7,6.9,0,F
+R4,10k,Resistor_SMD:R_0603_1608Metric,44,19.6,0,F
+R5,22R,Resistor_SMD:R_0603_1608Metric,20,20.5,0,F
+R6,22R,Resistor_SMD:R_0603_1608Metric,20,22.65,0,F
+R7,1k,Resistor_SMD:R_0603_1608Metric,44,6,0,F
+C3,10u,Capacitor_SMD:C_0805_2012Metric,19,2,0,F
+C4,100n,Capacitor_SMD:C_0805_2012Metric,19,4.4,0,F
+C5,1u,Capacitor_SMD:C_0805_2012Metric,18.7,9.3,0,F
+D1,Green,LED_SMD:LED_0805_2012Metric,43.6,3,0,F
+U3,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,24,49.5,90,F
+C6,100n,Capacitor_SMD:C_0603_1608Metric,26,45,0,F
+J4,Qwiic,Connector_JST:JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical,12.85,3.3,0,F
+J6,USB 5V OUT,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,45,56,0,F
+D4,150141M173100,LED_SMD:LED_RGB_Wuerth-PLCC4_3.2x2.8mm_150141M173100,54,19,0,F
+R20,680R,Resistor_SMD:R_0603_1608Metric,44,12,0,B
+R21,150R,Resistor_SMD:R_0603_1608Metric,44,14,0,B
+R22,150R,Resistor_SMD:R_0603_1608Metric,44,16,0,B
+R23,4.7k,Resistor_SMD:R_0603_1608Metric,17,4,0,B
+R24,4.7k,Resistor_SMD:R_0603_1608Metric,17,19.2,0,F
+U2,TPS63001DRCR,Package_SON:Texas_DRC0010J,34,39.0,0,F
+L1,2.2uH 2.5A,Inductor_SMD:L_Vishay_IFSC-1515AH_4x4x1.8mm,28.9,39.0,90,F
+C1,10u 10V,Capacitor_SMD:C_1206_3216Metric,33.8,42.45,0,F
+C2,10u 10V,Capacitor_SMD:C_1206_3216Metric,33.8,35.65,0,F
+C7,10u 10V,Capacitor_SMD:C_1206_3216Metric,33.8,33.15,0,F
+C8,100n,Capacitor_SMD:C_0805_2012Metric,38.1,39.0,0,F
+D2,SS14,Diode_SMD:D_SMA,31,46,0,F
+Q1,AO3401A,Package_TO_SOT_SMD:SOT-23,37.25,46.1,0,F
+R8,2.2k,Resistor_SMD:R_0603_1608Metric,39,42.75,0,F
+J5,B2B-PH-K,Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,47,50,0,F
+U4,MCP73831T-2ACI/OT,Package_TO_SOT_SMD:SOT-23-5,36,51.8,0,F
+C9,4.7u 10V,Capacitor_SMD:C_0805_2012Metric,40.3,53.0,0,F
+C10,4.7u 10V,Capacitor_SMD:C_0805_2012Metric,31.75,52.8,0,F
+R9,10k 1%,Resistor_SMD:R_0603_1608Metric,40.3,50.5,0,F
+J10,BM15B-GHS-TBT,Connector_JST:JST_GH_BM15B-GHS-TBT_1x15-1MP_P1.25mm_Vertical,32,28,0,F
+C100,10u 10V,Capacitor_SMD:C_0805_2012Metric,18.05,29.9,0,F
+U20,INMP441,S3_Local:INMP441,16,35.5,0,F
+C200,100n,Capacitor_SMD:C_0603_1608Metric,17,32,0,F
+R200,100k,Resistor_SMD:R_0603_1608Metric,16,39,0,F
+U21,MAX98357AETE+T,Package_DFN_QFN:TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm,11,36,0,B
+C201,100n,Capacitor_SMD:C_0603_1608Metric,11.9,32.8,0,B
+C202,10u 10V,Capacitor_SMD:C_0805_2012Metric,11.9,30.5,0,B
+J20,BM02B-SRSS-TB,Connector_JST:JST_SH_BM02B-SRSS-TB_1x02-1MP_P1.00mm_Vertical,11,46,0,F
+J21,DM3AT-SF-PEJM5,S3_Local:microSD_HC_Hirose_DM3AT-SF-PEJM5,70.8,23,90,F
+R201,10k,Resistor_SMD:R_0603_1608Metric,60.7,29,90,F
+R202,10k,Resistor_SMD:R_0603_1608Metric,58.7,29,90,F
+R203,10k,Resistor_SMD:R_0603_1608Metric,58.7,23,90,F
+R204,10k,Resistor_SMD:R_0603_1608Metric,58.7,18.2,90,F
+R205,10k,Resistor_SMD:R_0603_1608Metric,60.7,18.2,90,F
+C203,100n,Capacitor_SMD:C_0603_1608Metric,60.7,24.5,90,F
+C204,10u 10V,Capacitor_SMD:C_0805_2012Metric,56.25,25.3,90,F
+U30,QMI8658C,Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y,34.7,25,0,B
+U31,MAX17048G+T10,Package_DFN_QFN:TDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm,42.7,25,0,B
+U32,PCF85063ATT,Package_SO:TSSOP-8_3x3mm_P0.65mm,39.7,33,0,B
+Y30,32.768kHz 7pF,Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm,34.95,36,0,B
+U33,TCA9554PWR,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,25.7,30,0,B
+C300,100n,Capacitor_SMD:C_0603_1608Metric,33.9,22.2,0,B
+C301,100n,Capacitor_SMD:C_0603_1608Metric,38.3,24.2,0,B
+C302,100n,Capacitor_SMD:C_0603_1608Metric,42.2,22.3,0,B
+C303,100n,Capacitor_SMD:C_0603_1608Metric,41.7,36,0,B
+C304,100n,Capacitor_SMD:C_0603_1608Metric,28.5,34.15,0,B
+R300,10k,Resistor_SMD:R_0603_1608Metric,19.1,31.5,0,B
+R301,10k,Resistor_SMD:R_0603_1608Metric,19.1,29.5,0,B
+R302,4.7k,Resistor_SMD:R_0603_1608Metric,19.1,27.5,0,B
+J2,GPIO L,Connector_PinHeader_2.54mm:PinHeader_1x18_P2.54mm_Vertical,2,8.42,0,F
+J3,GPIO R,Connector_PinHeader_2.54mm:PinHeader_1x18_P2.54mm_Vertical,48.65,2.1,0,F
+J7,SPI TFT,Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical,52.25,2,90,F
+J8,JTAG,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,54,7,90,F
+J9,I2S,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,9,14,0,F
+J11,UART0,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,75.8,35,0,F
+J12,UART1,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,71.9,35,0,F
+J13,TWAI,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,53,33,90,F
+J14,ADC,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,13,14,0,F
+J15,Qwiic B,Connector_JST:JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical,75.5,10.4,0,F
+JP1,MCU,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,19,14,0,F
+JP2,LCD,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,23,34,0,F
+JP3,SENS,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,54,13,0,F
+JP4,SD,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,63,10.55,0,F
+JP5,MIC,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,7.3,31,0,F
+JP6,AMP,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,7.3,38,0,F
+JP7,DIN,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,17,43,0,F
+SW3,USER1,Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2,74,46.8,0,F
+SW4,USER2,Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2,74,50.9,0,F
+SW5,VOL+,Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2,11.3,9,0,F
+SW6,VOL-,Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2,68.2,55.7,0,F
+SW7,POWER,Button_Switch_SMD:SW_SPDT_PCM12,38,56.6,0,F
+R50,10k,Resistor_SMD:R_0603_1608Metric,16,18,0,B
+R51,10k,Resistor_SMD:R_0603_1608Metric,16,20,0,B
+R52,1k,Resistor_SMD:R_0603_1608Metric,44.6,38,0,F
+R53,10k,Resistor_SMD:R_0603_1608Metric,13,41,0,B
+R54,100k,Resistor_SMD:R_0603_1608Metric,13,43,0,B
+R55,100k,Resistor_SMD:R_0603_1608Metric,43,49,0,F
+D3,Amber,LED_SMD:LED_0805_2012Metric,44.6,41,0,F
+J40,USB4105-GF-A,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,60,56.75,0,F
+R400,5.1k 1%,Resistor_SMD:R_0603_1608Metric,54,49,0,F
+R401,5.1k 1%,Resistor_SMD:R_0603_1608Metric,66.8,50.4,0,F
+U41,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,60,49.5,90,F
+C400,100n,Capacitor_SMD:C_0603_1608Metric,63.4,47.75,0,F
+U42,AP2112K-3.3TRG1,Package_TO_SOT_SMD:SOT-23-5,67,45.1,0,F
+C401,1u 10V,Capacitor_SMD:C_0603_1608Metric,67,48,0,F
+C402,1u 10V,Capacitor_SMD:C_0603_1608Metric,67,42.2,0,F
+U40,CH340N,Package_SO:JEITA_SOIC-8_3.9x4.9mm_P1.27mm,60,42.4,90,F
+C403,100n,Capacitor_SMD:C_0603_1608Metric,62.4,37.9,0,F
+C404,100n,Capacitor_SMD:C_0603_1608Metric,58.95,37.9,0,F
+JP40,ESP RX,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,52.4,38.25,90,F
+JP41,ESP TX,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,52.4,41.8,90,F
+R402,1k,Resistor_SMD:R_0603_1608Metric,53.2,46.4,0,F
+R403,1k,Resistor_SMD:R_0603_1608Metric,54.7,44.4,0,F
+R56,1k,Resistor_SMD:R_0603_1608Metric,68,46,0,B
+R57,1k,Resistor_SMD:R_0603_1608Metric,68,48,0,B
