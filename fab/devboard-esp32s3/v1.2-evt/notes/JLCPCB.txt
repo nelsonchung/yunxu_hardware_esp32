@@ -15,7 +15,7 @@ pass  Silkscreen text size: smallest text 1 mm high, minimum 1 mm
 pass  Mask web: 0.1 mm, minimum 0.1 mm
 pass  Gerber folder: Exported files match
 pass  Fabrication ZIP: All archived files match the export
-pass  Drill holes: 346 holes in the files, 346 on the board
+pass  Drill holes: 362 holes in the files, 362 on the board
 pass  Copper spacing: no copper of different nets closer than 0.09 mm
 pass  Pad to track: pads and tracks of different nets at least 0.1 mm
 pass  Copper to board edge: copper to the outline and slots at least 0.2 mm
@@ -31,5 +31,5 @@ warn  Part numbers: 110 without a LCSC part number: C1, C2, C3, C4, C5, C6, C7, 
 info  Not populated: R206, R207, R208, R209, R210, R211
 warn  Left out of assembly: with pads but excluded from the BOM or placement files: TP1, TP2, TP3, TP4, TP5, TP6, TP7, TP8, TP9, TP10, TP11, TP12 and 2 more
 info  Rotations: 7 parts turned by the JLCPCB table: Q1 (SOT-23), U3 (SOT-23-6), U4 (SOT-23-5), U32 (TSSOP-8_3x3mm_P0.65mm), U33 (TSSOP-16_4.4x5mm_P0.65mm), U41 (SOT-23-6), U42 (SOT-23-5)
-warn  Rotation not in the table: Check D1 (LED_0805_2012Metric), D2 (D_SMA), D3 (LED_0805_2012Metric), D4 (LED_RGB_Wuerth-PLCC4_3.2x2.8mm_150141M173100), U1 (ESP32-S3-WROOM-1), U2 (Texas_DRC0010J), U20 (INMP441), U21 (TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm), U30 (LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y), U31 (TDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm), U40 (JEITA_SOIC-8_3.9x4.9mm_P1.27mm) in JLCPCB's 3D preview. If a part needs turning, set ft_rotation_offset on its symbol to the degrees to add and check the new export.
+warn  Rotation not in the table: Check D1 (LED_0805_2012Metric), D2 (D_SMA), D3 (LED_0805_2012Metric), D4 (LED_RGB_Wuerth-PLCC4_3.2x2.8mm_150141M173100), U1 (ESP32-S3-WROOM-1), U2 (Texas_DRC0010J), U20 (InvenSense_ICS-43434-6_3.5x2.65mm), U21 (TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm), U30 (LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y), U31 (TDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm), U40 (JEITA_SOIC-8_3.9x4.9mm_P1.27mm) in JLCPCB's 3D preview. If a part needs turning, set ft_rotation_offset on its symbol to the degrees to add and check the new export.
 warn  Rotation by package name: Check Q1 (SOT-23), U3 (SOT-23-6), U4 (SOT-23-5), U32 (TSSOP-8_3x3mm_P0.65mm), U33 (TSSOP-16_4.4x5mm_P0.65mm), U41 (SOT-23-6), U42 (SOT-23-5) in JLCPCB's 3D preview. Parts with the same package can face different ways. Leave correct placements unchanged. For kelvin-parts imports, ft_rotation_offset replaces the table rotation. Add any adjustment to the value shown above. For other libraries, enter just the adjustment. Recheck the preview after any change.
