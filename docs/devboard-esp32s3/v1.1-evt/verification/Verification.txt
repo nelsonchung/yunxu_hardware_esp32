@@ -1,17 +1,17 @@
 ZIP CRC OK, 14 files
 Closed profile 100.000 x 80.000 mm, origin (100.0, -60.0)
-Copper,L2,Inr: 13270 coordinates within outline
-Copper,L3,Inr: 14112 coordinates within outline
-Copper,L1,Top: 16905 coordinates within outline
-Copper,L4,Bot: 10257 coordinates within outline
-Soldermask,Top: 12328 coordinates within outline
-Soldermask,Bot: 3305 coordinates within outline
-Legend,Top: 4917 coordinates within outline
-Paste,Top: 432 coordinates within outline
+Copper,L2,Inr: 11490 coordinates within outline
+Copper,L3,Inr: 12417 coordinates within outline
+Copper,L1,Top: 15338 coordinates within outline
+Copper,L4,Bot: 9495 coordinates within outline
+Soldermask,Top: 11760 coordinates within outline
+Soldermask,Bot: 2861 coordinates within outline
+Legend,Top: 4583 coordinates within outline
+Paste,Top: 420 coordinates within outline
 Profile,NP: 5 coordinates within outline
 Paste,Bot: EMPTY (confirmed single-sided F.Cu assembly)
 Legend,Bot: 1292 coordinates within outline
-PTH round holes (mm: count) {0.2: 12, 0.3: 222, 0.75: 2, 1.0: 92}, slot lengths (mm) [1.7, 1.4, 1.7, 1.4, 1.7, 1.4, 1.7, 1.4]
+PTH round holes (mm: count) {0.2: 12, 0.3: 198, 0.75: 2, 1.0: 76}, slot lengths (mm) [1.7, 1.4, 1.7, 1.4, 1.7, 1.4, 1.7, 1.4]
 NPTH round holes (mm: count) {0.5: 1, 0.65: 4, 0.9: 2, 3.2: 4}, slot lengths (mm) []
 Job: 4 layers, 1.6 mm
 PASS: archive structure, profile, layer coordinates and drill geometry

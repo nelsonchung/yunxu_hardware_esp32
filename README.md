@@ -34,7 +34,7 @@
 
 * **JLCPCB 裸板打樣檔**：[DevBoard-V1.1-JLCPCB.zip](fab/devboard-esp32s3/v1.1-evt/gerber/DevBoard-V1.1-JLCPCB.zip)
 * **Kelvin / KiCad 專案**：[S3.kicad_pro](hardware/devboard-esp32s3/v1.1-evt/S3.kicad_pro) · [PCB](hardware/devboard-esp32s3/v1.1-evt/S3.kicad_pcb)
-* **BOM 與板廠說明**：[BOM.csv](fab/devboard-esp32s3/v1.1-evt/bom/BOM.csv)（115 料位，全部 Side=F） · [Stackup.txt](fab/devboard-esp32s3/v1.1-evt/notes/Stackup.txt) · [JLCPCB.txt](fab/devboard-esp32s3/v1.1-evt/notes/JLCPCB.txt)
+* **BOM 與板廠說明**：[BOM.csv](fab/devboard-esp32s3/v1.1-evt/bom/BOM.csv)（108 料位，全部 Side=F） · [Stackup.txt](fab/devboard-esp32s3/v1.1-evt/notes/Stackup.txt) · [JLCPCB.txt](fab/devboard-esp32s3/v1.1-evt/notes/JLCPCB.txt)
 * **手冊與接腳查詢**：[README.md](docs/devboard-esp32s3/v1.1-evt/README.md) · [Pins.csv](docs/devboard-esp32s3/v1.1-evt/pinmap/Pins.csv)
 * **圖面預覽**：[preflight.png](docs/devboard-esp32s3/v1.1-evt/renders/preflight.png) · [DevBoard-V1.1.png](docs/devboard-esp32s3/v1.1-evt/renders/DevBoard-V1.1.png) · [top.png](docs/devboard-esp32s3/v1.1-evt/renders/top.png) · [bottom.png](docs/devboard-esp32s3/v1.1-evt/renders/bottom.png)
 * **驗證報告**：[DRC.txt](docs/devboard-esp32s3/v1.1-evt/verification/DRC.txt)（0 violations / 0 unconnected） · [Verification.txt](docs/devboard-esp32s3/v1.1-evt/verification/Verification.txt)（PASS，Paste,Bot 空層）

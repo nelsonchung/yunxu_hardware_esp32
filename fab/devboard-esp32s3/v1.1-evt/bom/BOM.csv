@@ -20,8 +20,8 @@ J4,Qwiic,Connector_JST:JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical,14.5,5.0,0
 J6,USB 5V OUT,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,57.5,74.0,0,F
 D4,150141M173100,LED_SMD:LED_RGB_Wuerth-PLCC4_3.2x2.8mm_150141M173100,23.0,28.0,0,F
 R20,680R,Resistor_SMD:R_0603_1608Metric,22.5,31.3,0,F
-R21,150R,Resistor_SMD:R_0603_1608Metric,22.5,32.8,0,F
-R22,150R,Resistor_SMD:R_0603_1608Metric,22.5,34.3,0,F
+R21,100R,Resistor_SMD:R_0603_1608Metric,22.5,32.8,0,F
+R22,100R,Resistor_SMD:R_0603_1608Metric,22.5,34.3,0,F
 R23,4.7k,Resistor_SMD:R_0603_1608Metric,20.5,4.5,0,F
 R24,4.7k,Resistor_SMD:R_0603_1608Metric,20.5,7.0,0,F
 U2,TPS63001DRCR,Package_SON:Texas_DRC0010J,46.0,55.0,0,F
@@ -32,12 +32,12 @@ C7,10u 10V,Capacitor_SMD:C_1206_3216Metric,45.8,49.15,0,F
 C8,100n,Capacitor_SMD:C_0805_2012Metric,50.1,55.0,0,F
 D2,SS14,Diode_SMD:D_SMA,43.0,62.0,0,F
 Q1,AO3401A,Package_TO_SOT_SMD:SOT-23,49.25,62.1,0,F
-R8,2.2k,Resistor_SMD:R_0603_1608Metric,51.0,58.75,0,F
+R8,10k,Resistor_SMD:R_0603_1608Metric,51.0,58.75,0,F
 J5,B2B-PH-K,Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,60.0,66.0,0,F
 U4,MCP73831T-2ACI/OT,Package_TO_SOT_SMD:SOT-23-5,48.0,66.5,0,F
 C9,4.7u 10V,Capacitor_SMD:C_0805_2012Metric,52.5,68.0,0,F
 C10,4.7u 10V,Capacitor_SMD:C_0805_2012Metric,43.5,68.0,0,F
-R9,10k 1%,Resistor_SMD:R_0603_1608Metric,52.5,65.5,0,F
+R9,2k 1%,Resistor_SMD:R_0603_1608Metric,52.5,65.5,0,F
 J10,BM15B-GHS-TBT,Connector_JST:JST_GH_BM15B-GHS-TBT_1x15-1MP_P1.25mm_Vertical,42.0,29.0,0,F
 C100,10u 10V,Capacitor_SMD:C_0805_2012Metric,28.0,27.5,0,F
 U20,INMP441,S3_Local:INMP441,20.0,41.5,0,F
@@ -70,12 +70,9 @@ R301,10k,Resistor_SMD:R_0603_1608Metric,28.0,32.0,0,F
 R302,4.7k,Resistor_SMD:R_0603_1608Metric,28.0,34.0,0,F
 J2,GPIO L,Connector_PinHeader_2.54mm:PinHeader_1x18_P2.54mm_Vertical,3.0,14.0,0,F
 J3,GPIO R,Connector_PinHeader_2.54mm:PinHeader_1x18_P2.54mm_Vertical,97.0,14.0,0,F
-J7,SPI TFT,Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical,66.0,26.0,90,F
 J8,JTAG,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,68.5,31.5,90,F
 J9,I2S,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,12.0,20.0,0,F
 J11,UART0,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,72.5,44.5,0,F
-J12,UART1,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,66.0,44.5,0,F
-J13,TWAI,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,66.0,38.0,90,F
 J14,ADC,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,17.5,20.0,0,F
 J15,Qwiic B,Connector_JST:JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical,89.5,13.0,0,F
 JP1,MCU,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,23.0,20.0,0,F
@@ -85,8 +82,6 @@ JP4,SD,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,64.5,16.5,0,F
 JP5,MIC,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,11.5,40.5,0,F
 JP6,AMP,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,11.5,48.0,0,F
 JP7,DIN,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,11.5,55.5,0,F
-SW3,USER1,Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2,87.0,68.5,0,F
-SW4,USER2,Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2,87.0,74.0,0,F
 SW5,VOL+,Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2,13.0,11.5,0,F
 SW6,VOL-,Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2,21.0,11.5,0,F
 SW7,POWER,Button_Switch_SMD:SW_SPDT_PCM12,46.0,76.5,0,F
@@ -112,5 +107,3 @@ JP40,ESP RX,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,79.5,44.5
 JP41,ESP TX,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,85.0,44.5,0,F
 R402,1k,Resistor_SMD:R_0603_1608Metric,67.2,66.4,0,F
 R403,1k,Resistor_SMD:R_0603_1608Metric,68.7,64.4,0,F
-R56,1k,Resistor_SMD:R_0603_1608Metric,87.0,64.5,0,F
-R57,1k,Resistor_SMD:R_0603_1608Metric,91.5,64.5,0,F
