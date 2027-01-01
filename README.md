@@ -6,29 +6,48 @@
 
 ---
 
+## 目錄架構
+
+```text
+├── hardware/          # 設計原始檔（KiCad / Kelvin 專案與本地封裝庫）
+│   ├── devboard-esp32s3/v1.0-evt/
+│   └── r4-pro-compact/v1.0-evt/
+├── fab/               # 製造輸出（Gerber ZIP、BOM、疊層與板廠說明）
+│   ├── devboard-esp32s3/v1.0-evt/{gerber,bom,notes}/
+│   └── r4-pro-compact/v1.0-evt/{gerber,bom,notes}/
+├── docs/              # 文件、接腳圖、機構圖、渲染預覽與 ERC/DRC 驗證報告
+│   ├── devboard-esp32s3/v1.0-evt/{pinmap,renders,verification}/
+│   └── r4-pro-compact/v1.0-evt/{mechanical,renders,verification}/
+└── releases/          # 完整打包的專案歸檔 ZIP
+```
+
+---
+
 ## 硬體版本總覽
 
 ### 1. ESP32-S3 AI DevBoard V1.0（工程驗證板）
 
 80 × 60 mm 四層矩形開發驗證板，引出雙 USB-C、顯示器、音訊、感測器、microSD、擴充排針與 9 組隔離跳線／14 個裸銅測試點，方便逐支路除錯與量測電流。
 
-* **JLCPCB 裸板打樣檔**：[DevBoard-V1.0-JLCPCB.zip](outputs/DevBoard-V1.0/DevBoard-V1.0-JLCPCB.zip)
-* **完整專案壓縮包**：[ESP32-S3-AI-DevBoard-V1.0.zip](outputs/ESP32-S3-AI-DevBoard-V1.0.zip)
-* **Kelvin / KiCad 專案**：[S3.kicad_pro](outputs/DevBoard-V1.0/S3.kicad_pro) · [原理圖](outputs/DevBoard-V1.0/S3.kicad_sch) · [PCB](outputs/DevBoard-V1.0/S3.kicad_pcb)
-* **清單與接腳查詢**：[BOM.csv](outputs/DevBoard-V1.0/BOM.csv)（115 料位） · [Pins.csv](outputs/DevBoard-V1.0/Pins.csv) · [PinMap.html](outputs/DevBoard-V1.0/PinMap.html)
-* **圖面與手冊**：[preflight.png](outputs/DevBoard-V1.0/preflight.png) · [DevBoard.png](outputs/DevBoard-V1.0/DevBoard.png) · [README.md](outputs/DevBoard-V1.0/README.md)
-* **驗證報告**：[ERC.txt](outputs/DevBoard-V1.0/ERC.txt)（0 Err / 0 Warn） · [DRC.txt](outputs/DevBoard-V1.0/DRC.txt)（0 violations / 0 unconnected） · [Verification.txt](outputs/DevBoard-V1.0/Verification.txt)（PASS）
+* **JLCPCB 裸板打樣檔**：[DevBoard-V1.0-JLCPCB.zip](fab/devboard-esp32s3/v1.0-evt/gerber/DevBoard-V1.0-JLCPCB.zip)
+* **完整專案壓縮包**：[ESP32-S3-AI-DevBoard-V1.0.zip](releases/ESP32-S3-AI-DevBoard-V1.0.zip)
+* **Kelvin / KiCad 專案**：[S3.kicad_pro](hardware/devboard-esp32s3/v1.0-evt/S3.kicad_pro) · [原理圖](hardware/devboard-esp32s3/v1.0-evt/S3.kicad_sch) · [PCB](hardware/devboard-esp32s3/v1.0-evt/S3.kicad_pcb)
+* **BOM 與板廠說明**：[BOM.csv](fab/devboard-esp32s3/v1.0-evt/bom/BOM.csv)（115 料位） · [Stackup.txt](fab/devboard-esp32s3/v1.0-evt/notes/Stackup.txt) · [JLCPCB.txt](fab/devboard-esp32s3/v1.0-evt/notes/JLCPCB.txt)
+* **手冊與接腳查詢**：[README.md](docs/devboard-esp32s3/v1.0-evt/README.md) · [Pins.csv](docs/devboard-esp32s3/v1.0-evt/pinmap/Pins.csv) · [PinMap.html](docs/devboard-esp32s3/v1.0-evt/pinmap/PinMap.html)
+* **圖面預覽**：[preflight.png](docs/devboard-esp32s3/v1.0-evt/renders/preflight.png) · [DevBoard.png](docs/devboard-esp32s3/v1.0-evt/renders/DevBoard.png) · [top.png](docs/devboard-esp32s3/v1.0-evt/renders/top.png) · [bottom.png](docs/devboard-esp32s3/v1.0-evt/renders/bottom.png)
+* **驗證報告**：[ERC.txt](docs/devboard-esp32s3/v1.0-evt/verification/ERC.txt)（0 Err / 0 Warn） · [DRC.txt](docs/devboard-esp32s3/v1.0-evt/verification/DRC.txt)（0 violations / 0 unconnected） · [Verification.txt](docs/devboard-esp32s3/v1.0-evt/verification/Verification.txt)（PASS）
 
 ### 2. R4 Pro Compact（圓形工程樣機）
 
 直徑 60 mm 圓形四層雙面貼裝開發主板，透過三支 M2 隔柱直接對接 Waveshare 1.85" 圓形觸控螢幕背面。
 
-* **JLCPCB 裸板打樣檔**：[R4-Compact-A-JLCPCB.zip](outputs/R4-Pro-Compact/R4-Compact-A-JLCPCB.zip)
-* **完整專案壓縮包**：[R4-Compact-A-Kelvin.zip](outputs/R4-Pro-Compact/R4-Compact-A-Kelvin.zip)
-* **Kelvin / KiCad 專案**：[S3.kicad_pro](outputs/R4-Pro-Compact/S3.kicad_pro) · [原理圖](outputs/R4-Pro-Compact/S3.kicad_sch) · [PCB](outputs/R4-Pro-Compact/S3.kicad_pcb)
-* **清單與機構圖**：[BOM.csv](outputs/R4-Pro-Compact/BOM.csv) · [Assembly.html](outputs/R4-Pro-Compact/Assembly.html) · [Mounting.svg](outputs/R4-Pro-Compact/Mounting.svg)
-* **圖面與手冊**：[Preflight.png](outputs/R4-Pro-Compact/Preflight.png) · [PCB.png](outputs/R4-Pro-Compact/PCB.png) · [README.md](outputs/R4-Pro-Compact/README.md)
-* **驗證報告**：[ERC.txt](outputs/R4-Pro-Compact/ERC.txt)（0 Err / 0 Warn） · [DRC.txt](outputs/R4-Pro-Compact/DRC.txt)（0 violations / 0 unconnected） · [verification.txt](outputs/R4-Pro-Compact/verification.txt)（PASS）
+* **JLCPCB 裸板打樣檔**：[R4-Compact-A-JLCPCB.zip](fab/r4-pro-compact/v1.0-evt/gerber/R4-Compact-A-JLCPCB.zip)
+* **完整專案壓縮包**：[R4-Compact-A-Kelvin.zip](releases/R4-Compact-A-Kelvin.zip)
+* **Kelvin / KiCad 專案**：[S3.kicad_pro](hardware/r4-pro-compact/v1.0-evt/S3.kicad_pro) · [原理圖](hardware/r4-pro-compact/v1.0-evt/S3.kicad_sch) · [PCB](hardware/r4-pro-compact/v1.0-evt/S3.kicad_pcb)
+* **BOM 與板廠說明**：[BOM.csv](fab/r4-pro-compact/v1.0-evt/bom/BOM.csv) · [stackup.txt](fab/r4-pro-compact/v1.0-evt/notes/stackup.txt) · [JLCPCB.txt](fab/r4-pro-compact/v1.0-evt/notes/JLCPCB.txt)
+* **手冊與機構圖**：[README.md](docs/r4-pro-compact/v1.0-evt/README.md) · [Assembly.html](docs/r4-pro-compact/v1.0-evt/mechanical/Assembly.html) · [Assembly.png](docs/r4-pro-compact/v1.0-evt/mechanical/Assembly.png) · [Mounting.svg](docs/r4-pro-compact/v1.0-evt/mechanical/Mounting.svg)
+* **圖面預覽**：[Preflight.png](docs/r4-pro-compact/v1.0-evt/renders/Preflight.png) · [PCB.png](docs/r4-pro-compact/v1.0-evt/renders/PCB.png) · [Top.png](docs/r4-pro-compact/v1.0-evt/renders/Top.png) · [Bottom.png](docs/r4-pro-compact/v1.0-evt/renders/Bottom.png)
+* **驗證報告**：[ERC.txt](docs/r4-pro-compact/v1.0-evt/verification/ERC.txt)（0 Err / 0 Warn） · [DRC.txt](docs/r4-pro-compact/v1.0-evt/verification/DRC.txt)（0 violations / 0 unconnected） · [verification.txt](docs/r4-pro-compact/v1.0-evt/verification/verification.txt)（PASS）
 
 ---
 
